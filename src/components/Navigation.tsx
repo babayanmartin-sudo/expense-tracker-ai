@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LayoutDashboard, List, PlusCircle, Wallet } from "lucide-react";
+import { LayoutDashboard, List, PlusCircle, Wallet, Upload } from "lucide-react";
 
 const links = [
   { href: "/", label: "Dashboard", icon: LayoutDashboard },
   { href: "/expenses", label: "Expenses", icon: List },
   { href: "/expenses/new", label: "Add Expense", icon: PlusCircle },
+  { href: "/export", label: "Export Hub", icon: Upload },
 ];
 
 export default function Navigation() {
